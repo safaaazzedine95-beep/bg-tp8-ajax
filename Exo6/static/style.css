@@ -1,0 +1,31 @@
+/* ===== Style général ===== */
+body { font-family: Arial, Helvetica, sans-serif; background:#f5f5f5; margin:0; padding:20px; }
+.container { max-width:900px; margin:0 auto; background:#fff; border:1px solid #ddd; padding-bottom:10px; }
+
+/* ===== Formulaires (ajout / édition) ===== */
+#form_container, #form_edit_container { display:flex; align-items:center; gap:8px; padding:10px; flex-wrap:wrap; }
+#form_container[hidden], #form_edit_container[hidden] { display:none; }  /* respecter l'attribut hidden */
+.form_group { display:flex; align-items:center; gap:4px; }
+.form_label { font-size:12px; font-weight:bold; }
+.form_field { height:24px; border:1px solid #aaa; padding:0 4px; }
+
+/* ===== Boutons ===== */
+button { color:#fff; font-weight:bold; border:0; cursor:pointer; padding:0 10px; height:32px; }
+.btn-add { background-color:#00b300; }
+.btn-actualiser { background-color:black; height:32px; cursor:pointer; border:0px; color:white; font-weight:bold; }
+.btn-del { background-color:#ff0000; }
+.btn-consols { background-color:#bf8f00; }
+td button { background:#eee; color:#888; height:22px; font-weight:normal; border:1px solid #ccc; }
+
+/* ===== Tableau ===== */
+table { width:100%; border-collapse:collapse; border:0; }
+th { background:#007bbd; color:#fff; padding:10px; text-align:center; }
+td { padding:10px; border-bottom:1px solid #ddd; font-size:14px; }
+.col_number { text-align:center; width:10%; }
+.col_text   { text-align:left; }
+.col_chkbox { text-align:center; width:5%; }
+.col_edit   { text-align:center; width:10%; }
+
+/* ===== Résumé et boutons d'action ===== */
+#summary { display:flex; justify-content:space-between; background:#eee; padding:0 12px; font-size:14px; }
+#container_btn { display:flex; justify-content:flex-end; gap:8px; padding:12px; }

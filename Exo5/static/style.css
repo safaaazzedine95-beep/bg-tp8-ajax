@@ -1,0 +1,26 @@
+/* ===== Style de Gestion Persons ===== */
+body { font-family: Verdana, sans-serif; font-size: 13px; margin: 20px; }
+
+#form_container { border: 1px solid #ddd; padding: 10px; }
+.form_group { display: inline-block; margin-right: 8px; }
+.form_label { font-weight: bold; }
+.form_field { height: 28px; border: 1px solid #ccc; border-radius: 3px; }
+
+.btn-add {
+    background-color: #00b300; height: 32px; cursor: pointer;
+    border: 0px; color: white; font-weight: bold;
+}
+/* Règle CSS de l'exercice 5 : bouton Actualiser */
+.btn-actualiser {
+    background-color: black; height: 32px; cursor: pointer;
+    border: 0px; color: white; font-weight: bold;
+}
+
+table { width: 100%; border-collapse: collapse; margin-top: 10px; border: 1px solid #ddd; }
+th { background-color: #007bbb; color: white; padding: 10px; }
+td { padding: 10px; border: 1px solid #ddd; }
+.col_number  { text-align: center; width: 8%; }
+.col_text    { text-align: left; }
+.col_chkbox  { text-align: center; width: 8%; }
+
+#summary { background-color: #eee; display: flex; justify-content: space-between; padding: 0 10px; }

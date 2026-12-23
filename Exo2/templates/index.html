@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8"><title>Exo 2</title>
+    <!-- Liaison avec le fichier JS du dossier static -->
+    <script src="{{url_for('static', filename='script.js')}}"></script>
+</head>
+<body>
+    <h1>Bienvenue sur Single Page App (Exo 2)</h1>
+    <!-- Un simple <button> : pas de soumission de formulaire, donc pas de rechargement -->
+    <button onclick="getData()">Obtenir les données</button>
+</body>
+</html>
